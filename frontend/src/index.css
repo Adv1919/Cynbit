@@ -1,0 +1,45 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    box-sizing: border-box;
+  }
+  body {
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    background-color: #f7fafa;
+    color: #111827;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+  ::-webkit-scrollbar {
+    width: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #f7fafa;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #cbd5e1;
+    border-radius: 3px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #94a3b8;
+  }
+}
+
+@layer utilities {
+  .font-mono {
+    font-family: 'JetBrains Mono', monospace;
+  }
+  .glass-nav {
+    background-color: rgba(247, 250, 250, 0.85);
+    backdrop-filter: blur(12px);
+  }
+  .card-glow {
+    box-shadow: 0 0 0 2px rgba(0, 96, 103, 0.25), 0 8px 24px rgba(0, 96, 103, 0.08);
+  }
+  .card-soft {
+    box-shadow: 0 4px 20px rgba(17, 24, 39, 0.04);
+  }
+}
